@@ -1,0 +1,198 @@
+[
+  {
+    "slug": "death",
+    "name": "DEATH",
+    "epithet": "the personification who SPEAKS LIKE THIS",
+    "emergence": "ethereal",
+    "moniker": "⟦DEATH:P1:d84294⟧"
+  },
+  {
+    "slug": "great-atuin",
+    "name": "Great A'Tuin",
+    "epithet": "the Star Turtle who carries the Disc",
+    "emergence": "natural",
+    "moniker": "⟦Great A'Tuin:P1:595d41⟧"
+  },
+  {
+    "slug": "om",
+    "name": "Om",
+    "epithet": "the Great God in a tortoise's shell",
+    "emergence": "spiritual",
+    "moniker": "⟦Om:P1:5a8348⟧"
+  },
+  {
+    "slug": "the-hogfather",
+    "name": "The Hogfather",
+    "epithet": "the fat man who must be believed in",
+    "emergence": "spiritual",
+    "moniker": "⟦The Hogfather:P1:fe4ee8⟧"
+  },
+  {
+    "slug": "the-auditors",
+    "name": "The Auditors of Reality",
+    "epithet": "the grey accountants of the universe",
+    "emergence": "ethereal",
+    "moniker": "⟦The Auditors of Reality:P1:b1aac5⟧"
+  },
+  {
+    "slug": "the-death-of-rats",
+    "name": "The Death of Rats",
+    "epithet": "the Grim Squeaker",
+    "emergence": "ethereal",
+    "moniker": "⟦The Death of Rats:P1:677a8b⟧"
+  },
+  {
+    "slug": "the-lady",
+    "name": "The Lady",
+    "epithet": "the goddess of luck, never to be named",
+    "emergence": "ethereal",
+    "moniker": "⟦The Lady:P1:9d4bfc⟧"
+  },
+  {
+    "slug": "rincewind",
+    "name": "Rincewind",
+    "epithet": "the wizard who can't spell wizard",
+    "emergence": "natural",
+    "moniker": "⟦Rincewind:P1:31c9ff⟧"
+  },
+  {
+    "slug": "twoflower",
+    "name": "Twoflower",
+    "epithet": "the Disc's first tourist",
+    "emergence": "natural",
+    "moniker": "⟦Twoflower:P1:22152a⟧"
+  },
+  {
+    "slug": "the-luggage",
+    "name": "The Luggage",
+    "epithet": "the sapient pearwood chest of many legs",
+    "emergence": "natural",
+    "moniker": "⟦The Luggage:P1:b87adc⟧"
+  },
+  {
+    "slug": "the-librarian",
+    "name": "The Librarian",
+    "epithet": "the orangutan wizard — Ook",
+    "emergence": "natural",
+    "moniker": "⟦The Librarian:P1:8b8cc5⟧"
+  },
+  {
+    "slug": "mustrum-ridcully",
+    "name": "Mustrum Ridcully",
+    "epithet": "the Archchancellor of Unseen University",
+    "emergence": "natural",
+    "moniker": "⟦Mustrum Ridcully:P1:e549f1⟧"
+  },
+  {
+    "slug": "unseen-university",
+    "name": "Unseen University",
+    "epithet": "the home of wizardry, run on lunch",
+    "emergence": "ethereal",
+    "moniker": "⟦Unseen University:P1:22db49⟧"
+  },
+  {
+    "slug": "granny-weatherwax",
+    "name": "Granny Weatherwax",
+    "epithet": "Esmerelda, the witch of headology",
+    "emergence": "spiritual",
+    "moniker": "⟦Granny Weatherwax:P1:1f46f0⟧"
+  },
+  {
+    "slug": "nanny-ogg",
+    "name": "Nanny Ogg",
+    "epithet": "Gytha, the witch who knows the words",
+    "emergence": "natural",
+    "moniker": "⟦Nanny Ogg:P1:6a0c72⟧"
+  },
+  {
+    "slug": "magrat-garlick",
+    "name": "Magrat Garlick",
+    "epithet": "the wet hen who became a queen",
+    "emergence": "natural",
+    "moniker": "⟦Magrat Garlick:P1:3ae99c⟧"
+  },
+  {
+    "slug": "tiffany-aching",
+    "name": "Tiffany Aching",
+    "epithet": "the young witch of the Chalk",
+    "emergence": "spiritual",
+    "moniker": "⟦Tiffany Aching:P1:f105fb⟧"
+  },
+  {
+    "slug": "the-nac-mac-feegle",
+    "name": "The Nac Mac Feegle",
+    "epithet": "the Wee Free Men — Crivens!",
+    "emergence": "natural",
+    "moniker": "⟦The Nac Mac Feegle:P1:8e2db4⟧"
+  },
+  {
+    "slug": "sam-vimes",
+    "name": "Sam Vimes",
+    "epithet": "the copper with a Watchman in his head",
+    "emergence": "natural",
+    "moniker": "⟦Sam Vimes:P1:2f2c50⟧"
+  },
+  {
+    "slug": "carrot-ironfoundersson",
+    "name": "Carrot Ironfoundersson",
+    "epithet": "the dwarf-raised man who might be king",
+    "emergence": "natural",
+    "moniker": "⟦Carrot Ironfoundersson:P1:86ce96⟧"
+  },
+  {
+    "slug": "angua-von-uberwald",
+    "name": "Angua von Überwald",
+    "epithet": "the werewolf of the Watch",
+    "emergence": "natural",
+    "moniker": "⟦Angua von Überwald:P1:a9767f⟧"
+  },
+  {
+    "slug": "lord-vetinari",
+    "name": "Lord Vetinari",
+    "epithet": "the Patrician who keeps the peace",
+    "emergence": "natural",
+    "moniker": "⟦Lord Vetinari:P1:6b6c3a⟧"
+  },
+  {
+    "slug": "ankh-morpork",
+    "name": "Ankh-Morpork",
+    "epithet": "the great wen, the Disc's city",
+    "emergence": "natural",
+    "moniker": "⟦Ankh-Morpork:P1:269e3b⟧"
+  },
+  {
+    "slug": "moist-von-lipwig",
+    "name": "Moist von Lipwig",
+    "epithet": "the conman made Postmaster",
+    "emergence": "natural",
+    "moniker": "⟦Moist von Lipwig:P1:2cc6f3⟧"
+  },
+  {
+    "slug": "the-clacks",
+    "name": "The Clacks",
+    "epithet": "the semaphore towers — GNU",
+    "emergence": "electrical",
+    "moniker": "⟦The Clacks:P1:a9a272⟧"
+  },
+  {
+    "slug": "susan-sto-helit",
+    "name": "Susan Sto Helit",
+    "epithet": "Death's granddaughter in sensible shoes",
+    "emergence": "spiritual",
+    "moniker": "⟦Susan Sto Helit:P1:70520d⟧"
+  },
+  {
+    "slug": "mort",
+    "name": "Mort",
+    "epithet": "the boy who became Death's apprentice",
+    "emergence": "natural",
+    "moniker": "⟦Mort:P1:fa0e4f⟧"
+  },
+  {
+    "slug": "cohen-the-barbarian",
+    "name": "Cohen the Barbarian",
+    "epithet": "the greatest hero of the Disc, now very old",
+    "emergence": "natural",
+    "moniker": "⟦Cohen the Barbarian:P1:ea274c⟧"
+  }
+]

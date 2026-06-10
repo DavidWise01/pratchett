@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Unseen University",
+  "universe": "P1 · Terry Pratchett",
+  "emergence": "ethereal",
+  "moniker": "⟦Unseen University:P1:22db49⟧",
+  "carbon": "unseen-university.carbon.tiff (TIFF)",
+  "silicon": "unseen-university.silicon.png (PNG)",
+  "seal_sha256": "73079fd4fcf3803989b5ecf4e1a31b9d8d375a9cb6d97e125589b4e6428b959e",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
