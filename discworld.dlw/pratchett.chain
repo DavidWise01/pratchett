@@ -2,8 +2,8 @@ ROOT0-DLW-CHAIN-v1
 index : 658
 slug  : pratchett
 seal  : 826f4ef3ad7bfd80078a5529324e1105165962e9c1235aac7a3eb4966077c04c
-prev  : 8abb089be9d3d3af5680af44726d83cc7903ef47ae7ddd7cdae3a5097a348f8f
-link  : 685cf2e6872d829fe8c9250e0eef4930891bb00ff7179f69e22ae3bc0d8daf4a
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+prev  : a7bba288af2d1cf27982eede356b1d4d9cfc602274bb5b23d3cd4f3491e86f22
+link  : e49d1d886641cb30709769a5500b6c0dbafd22d5f458cce6d5400ff8a2fd45c0
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
